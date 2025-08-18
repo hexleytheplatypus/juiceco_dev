@@ -1,91 +1,681 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
-                <title>Coming Soon - JuiceCo</title>
-                <style>
-                    body {
-                        margin: 0;
-                        padding: 0;
-                        background-color: #EFEFEF;
-                        color: #fff;
-                        font-family: Arial, sans-serif;
-                        display: flex;
-                        flex-direction: column;
-                        height: 100vh;
-                        justify-content: space-between;
-                        text-align: center;
-                    }
-                    
-                    .container {
-                        display: flex;
-                        flex-direction: column;
-                        justify-content: center;
-                        align-items: center;
-                        flex: 1;
-                    }
-                    
-                    .icon {
-                        font-size: 80px;
-                        margin-bottom: 20px;
-                    }
-                    
-                    .banner {
-                        font-size: 24px;
-                        font-weight: bold;
-                        background-color: #444;
-                        padding: 10px 20px;
-                        border-radius: 5px;
-                    }
-                    
-                    footer {
-                        background-color: #444;
-                        padding: 20px;
-                        font-size: 14px;
-                    }
-                    
-                    footer ul {
-                        list-style-type: none;
-                        padding: 0;
-                        margin: 0;
-                    }
-                    
-                    footer li {
-                        margin-bottom: 10px;
-                    }
-                    
-                    footer a {
-                        color: #00bcd4;
-                        text-decoration: none;
-                    }
-                    
-                    footer a:hover {
-                        text-decoration: underline;
-                    }
-                </style>
-    </head>
-    <body>
-        <div class="container">
-            <layer id = "layer1"><img src="macOS.png" class="center"></layer>
-            <div class="banner">Coming Soon</div>
-        </div>
-        
-        <footer>
-            <ul>
-                <li>
-                    &copy;2024 <a href="https://juiceco.dev/">JuiceCo</a>
-                </li>
-                <li>
-                    JuiceCo does not collect user information. Privacy is a fundamental human right.
-                </li>
-                <li>
-                    Write Us: 2015 Pion Rd, Fort Wayne, IN 46845
-                </li>
-                <li>
-                    <a href="mailto:hexleytheplatypus@juiceco.dev">Email Us</a>
-                </li>
-            </ul>
-        </footer>
-    </body>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consoles</title>
+    <link rel="icon" type="image/svg" href="Images/ConsolesIcon.svg" />
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: radial-gradient(
+                ellipse at 60% 20%,
+                #e3e9f7 30%,
+                #c3cfe2 75%,
+                #a3b2c2 100%
+            );
+            color: #1d1d1f;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .main-sections {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            gap: 48px;
+            width: 100%;
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 32px;
+            position: relative;
+            z-index: 2;
+            box-sizing: border-box;
+        }
+
+        .consoles {
+            display: block;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(180deg, #7b7afc 0%, #a165fb 100%);
+            position: relative;
+            overflow: hidden;
+            border-radius: 40px;
+            box-shadow: 0 12px 32px 0 rgba(80, 80, 110, 0.1),
+                0 2px 8px 0 rgba(120, 120, 170, 0.04) inset;
+            padding: 12px;
+            width: 100%;
+            max-width: none;
+            flex: 1 1 0;
+            box-sizing: border-box;
+            min-height: 260px;
+        }
+
+        .consoles-background {
+            display: flex;
+            width: 100%;
+            max-width: 1600px;
+            margin: 0 auto;
+            background: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.36) 8%,
+                rgba(167, 139, 250, 0.3) 44%,
+                rgba(196, 181, 253, 0.24) 100%
+            );
+            border-radius: 40px;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 2px 24px 0 rgba(120, 70, 200, 0.1) inset;
+        }
+
+        .consoles-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.36) 8%,
+                rgba(167, 139, 250, 0.3) 44%,
+                rgba(196, 181, 253, 0.24) 100%
+            );
+            border-radius: 40px;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .consoles::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                    135deg,
+                    rgba(255, 255, 255, 0.25) 45%,
+                    rgba(200, 220, 255, 0.1)
+                ),
+                rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .consoles-content {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 8px 12px 32px 12px;
+            background: linear-gradient(
+                135deg,
+                rgba(139, 92, 246, 0.45) 8%,
+                rgba(167, 139, 250, 0.4) 44%,
+                rgba(196, 181, 253, 0.32) 100%
+            );
+            border-radius: 40px;
+            box-shadow: 0 8px 48px 0 rgba(120, 70, 200, 0.16),
+                0 2px 24px 0 rgba(139, 92, 246, 0.1) inset;
+            border: 1.5px solid rgba(255, 255, 255, 0.24);
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 85px;
+        }
+
+        .consoles-content h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin: 20px 0 0 0;
+            background: linear-gradient(
+                90deg,
+                #ffffff 20%,
+                #eaf0fb 55%,
+                #e0e6f7 80%,
+                #fff 100%
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+            filter: drop-shadow(
+                    0 2px 10px rgba(220, 230, 255, 0.22)
+                )
+                drop-shadow(0 4px 16px rgba(180, 200, 255, 0.11));
+            text-shadow: 0 2px 8px rgba(255, 255, 255, 0.22),
+                0 3px 12px rgba(130, 160, 230, 0.1);
+            position: relative;
+        }
+
+        .consoles-content p {
+            font-size: 1.2rem;
+            margin: 20px 0;
+            color: #333;
+            text-shadow: 0 1px 6px rgba(240, 240, 255, 0.17);
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background: rgba(255, 255, 255, 0.16);
+            color: #fff;
+            text-shadow: 0 2px 8px rgba(180, 200, 255, 0.3),
+                0 1px 0 rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            border-radius: 40px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border: 1.5px solid rgba(255, 255, 255, 0.17);
+            backdrop-filter: blur(16px) saturate(180%);
+            box-shadow: 0 2px 12px 0 rgba(0, 113, 227, 0.13);
+            transition: transform 0.3s cubic-bezier(0.47, 1.64, 0.41, 0.8),
+                box-shadow 0.3s cubic-bezier(0.47, 1.64, 0.41, 0.8),
+                background 0.3s;
+            margin-bottom: 16px;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.07);
+            box-shadow: 0 12px 24px rgba(0, 113, 227, 0.22);
+            background: rgba(255, 255, 255, 0.23);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0px;
+            padding: 0;
+            width: 50%;
+            max-width: 680px;
+            min-width: 340px;
+            background: linear-gradient(
+                135deg,
+                rgba(255, 255, 255, 0.61) 60%,
+                rgba(186, 172, 255, 0.15) 100%
+            );
+            border-radius: 40px;
+            backdrop-filter: blur(40px) saturate(180%);
+            border: 1.5px solid rgba(255, 255, 255, 0.24);
+            box-shadow: 0 2px 24px 0 rgba(120, 70, 200, 0.15) inset,
+                0 2px 12px 0 rgba(150, 100, 240, 0.09);
+            position: relative;
+            z-index: 3;
+            margin: 0;
+            flex: 1 1 0;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.28);
+            backdrop-filter: blur(24px) saturate(170%);
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            padding: 14px 12px;
+            text-align: center;
+            box-shadow: 0 4px 24px rgba(155, 180, 255, 0.13),
+                0 1px 4px rgba(100, 100, 120, 0.07) inset;
+            transition: transform 0.3s ease, box-shadow 0.3s;
+            transform: scale(0.9);
+        }
+
+        .feature-card:hover {
+            transform: scale(0.96);
+            box-shadow: 0 8px 36px rgba(120, 170, 255, 0.15);
+        }
+
+        .feature-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #1d1d1f;
+        }
+
+        .feature-card p {
+            font-size: 1.1rem;
+            color: #333;
+            text-shadow: 0 1px 6px rgba(240, 240, 255, 0.13);
+        }
+
+        footer {
+            text-align: center;
+            padding: 28px;
+            background: rgba(255, 255, 255, 0.13);
+            color: #666;
+            font-size: 0.9rem;
+            border-radius: 0;
+            backdrop-filter: blur(12px) saturate(110%);
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 1px 7px 1px rgba(180, 200, 255, 0.05) inset;
+        }
+
+        footer a {
+            color: #0071e3;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        @media (max-width: 975px) {
+            .main-sections {
+                flex-direction: column;
+                gap: 32px;
+                align-items: center;
+                padding: 32px 16px;
+            }
+            .consoles,
+            .features {
+                width: 100%;
+                max-width: 540px;
+                margin: 0 auto 32px auto;
+            }
+            .consoles {
+                min-height: 220px;
+            }
+        }
+
+        @media (max-width: 975px) {
+            .consoles {
+                min-height: 220px;
+                padding: 10px 4vw 16px 4vw;
+            }
+            .consoles-content {
+                min-height: 160px;
+                padding: 6px 3vw 26px 3vw;
+                gap: 44px;
+            }
+            .consoles-icon-image {
+                max-width: 90px;
+                transform: scale(1.7);
+                margin: 8px auto 0 auto;
+                align-self: center;
+                display: block;
+            }
+        }
+
+        @media (min-width: 600px) and (max-width: 975px) {
+            .consoles {
+                min-width: 380px;
+                padding: 24px 7vw 28px 7vw;
+                min-height: 280px;
+            }
+            .consoles-content {
+                min-width: 320px;
+                gap: 60px;
+                padding: 10px 5vw 32px 5vw;
+            }
+        }
+
+        @media (min-width: 600px) and (max-width: 975px) {
+            .consoles {
+                min-height: 520px;
+                width:90vw;
+                max-width: 860px;
+                margin-left: auto;
+                margin-right: auto;
+                padding-left: 0 !important;
+                padding-right: 0 !important;
+            }
+            .consoles-content {
+                width: 84vw !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                padding-left: 40px !important;
+                padding-right: 40px !important;
+                min-width: unset !important;
+                min-height: 480px;
+                position: relative;
+                margin-top: 0 !important;
+                top: -5px;
+            }
+            .consoles-content h1 {
+                transform: translateY(-80px);
+            }
+            .cta-button {
+                position: absolute;
+                left: 0;
+                right: 0;
+                bottom: 10px;
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 0 !important;
+                width: fit-content;
+                z-index: 10;
+            }
+            .consoles-icon-image {
+                transform: scale(4.0) translateY(-14px) !important;
+            }
+            .features {
+                width: 90vw;
+                max-width: 900px;
+                margin-left: auto;
+                margin-right: auto;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                margin-bottom: 8px !important;
+            }
+            .feature-card {
+                width: 98%;
+                max-width: none;
+                margin-left: auto;
+                margin-right: auto;
+                box-sizing: border-box;
+            }
+            .main-sections {
+                gap: 18px !important;
+            }
+        }
+
+        @media (max-width: 599px) {
+            .main-sections {
+                gap: 10px !important;
+                padding: 16px 18px !important;
+            }
+            .consoles {
+                min-height: 320px;
+                padding: 16px 18px 18px 18px !important;
+                margin-bottom: 28px !important;
+                margin-top: 20px !important;
+            }
+            .consoles-content {
+                min-height: 200px;
+                gap: 20px;
+                padding: 11px 4vw 0 4vw !important;
+                width: calc(100% + 8px) !important;
+                margin-left: -4px !important;
+                margin-right: -4px !important;
+                max-width: none !important;
+            }
+            .features {
+                padding-left: 18px !important;
+                padding-right: 18px !important;
+                margin-top: 0 !important;
+                margin-bottom: 32px !important;
+                grid-template-columns: 1fr !important;
+            }
+            .consoles-icon-image {
+                max-width: 44px !important;
+                transform: scale(1) !important;
+            }
+            .cta-button {
+                margin-top: 42px !important;
+            }
+            .consoles-content h1 {
+                transform: translateY(-22px);
+            }
+            .feature-card {
+                width: calc(100% + 40px) !important;
+                margin-left: -20px !important;
+                margin-right: -20px !important;
+                box-sizing: border-box;
+            }
+        }
+
+        @media (max-width: 599px) {
+            .main-sections,
+            .consoles,
+            .features {
+                padding: 6px 20px !important;
+                margin: 0 auto 1px auto !important;
+            }
+            .main-sections {
+                gap: 4px !important;
+                padding-left: 20px !important;
+                padding-right: 20px !important;
+            }
+            .features {
+                padding-left: 20px !important;
+                padding-right: 20px !important;
+                box-sizing: border-box !important;
+                margin-top: 0 !important;
+                margin-bottom: 20px !important;
+                grid-template-columns: 1fr !important;
+            }
+            .feature-card {
+                padding: 10px 6px;
+            }
+            .consoles {
+                min-height: 423px;
+                padding: 12px 20px 30px 20px !important;
+                margin-bottom: 20px !important;
+                margin-top: 14px !important;
+            }
+            .consoles-content {
+                min-height: 270px;
+                padding: 11px 2vw 0 2vw !important;
+                width: calc(100% + 8px) !important;
+                margin-left: -4px !important;
+                margin-right: -4px !important;
+                max-width: none !important;
+                gap: 18px;
+            }
+            .consoles-icon-image {
+                max-width: 130px !important;
+                transform: scale(2.5) !important;
+                margin: 8px auto 0 auto !important;
+            }
+            .cta-button {
+                margin-top: 40px !important;
+            }
+            .consoles-content h1 {
+                transform: translateY(-15px);
+            }
+        }
+
+        .consoles-icon-image {
+            width: 100%;
+            max-width: 144px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            justify-self: center;
+            align-self: center;
+            transform: scale(3.5);
+            transition: transform 0.3s cubic-bezier(0.47, 1.64, 0.41, 0.8);
+            opacity: 0.7;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: radial-gradient(
+                    ellipse at 60% 20%,
+                    rgba(28, 31, 49, 1) 25%,
+                    rgba(49, 54, 98, 0.93) 75%,
+                    rgba(26, 27, 44, 0.95) 100%
+                );
+                color: #f8fafd;
+            }
+            .main-sections {
+                background: none;
+            }
+            .consoles {
+                background: linear-gradient(180deg, #7b7afc 0%, #a165fb 100%);
+                box-shadow: 0 12px 36px 0 rgba(38, 50, 110, 0.36),
+                    0 2px 12px 0 rgba(80, 90, 140, 0.23) inset;
+            }
+            .consoles-background {
+                background: linear-gradient(
+                    135deg,
+                    rgba(60, 58, 110, 0.43) 12%,
+                    rgba(110, 98, 198, 0.23) 68%,
+                    rgba(55, 60, 130, 0.18) 100%
+                );
+                box-shadow: 0 2px 36px 0 rgba(90, 100, 160, 0.14) inset;
+            }
+            .consoles-bg {
+                background: linear-gradient(
+                    135deg,
+                    rgba(36, 32, 100, 0.25) 12%,
+                    rgba(70, 62, 130, 0.16) 68%,
+                    rgba(40, 32, 60, 0.11) 100%
+                );
+            }
+            .consoles::before {
+                background: linear-gradient(
+                        135deg,
+                        rgba(80, 90, 130, 0.19) 55%,
+                        rgba(160, 180, 255, 0.09)
+                    ),
+                    rgba(80, 90, 150, 0.09);
+                border: 1.5px solid rgba(170, 170, 230, 0.08);
+            }
+            .consoles-content {
+                position: relative;
+                z-index: 2;
+                width: 100%;
+                padding: 8px 12px 32px 12px;
+                background: linear-gradient(
+                    135deg,
+                    rgba(120, 110, 200, 0.37) 8%,
+                    rgba(140, 128, 220, 0.24) 54%,
+                    rgba(180, 170, 250, 0.15) 100%
+                );
+                border-radius: 40px;
+                box-shadow: 0 10px 60px 0 rgba(100, 120, 220, 0.31),
+                    0 4px 28px 0 rgba(80, 60, 120, 0.22) inset;
+                border: 1.2px solid rgba(220, 230, 255, 0.17);
+                box-sizing: border-box;
+            }
+            .consoles h1 {
+                background: linear-gradient(90deg, #eaf0ff 10%, #b7b8ec 68%, #a4aee7 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                color: transparent;
+                filter: drop-shadow(0 2px 12px rgba(60, 100, 180, 0.24))
+                    drop-shadow(0 4px 24px rgba(120, 140, 200, 0.18));
+                text-shadow: 0 2px 12px rgba(90, 110, 160, 0.18),
+                    0 3px 18px rgba(120, 160, 255, 0.11);
+            }
+            .consoles p {
+                color: #d5d5e6;
+                text-shadow: 0 1px 6px rgba(60, 70, 110, 0.19);
+            }
+            .cta-button {
+                background: rgba(36, 40, 70, 0.42);
+                color: #f8fafd;
+                text-shadow: 0 2px 12px rgba(90, 130, 220, 0.21),
+                    0 1px 0 rgba(80, 90, 180, 0.17);
+                border: 1.5px solid rgba(120, 120, 180, 0.13);
+                backdrop-filter: blur(18px) saturate(160%);
+                box-shadow: 0 2px 18px 0 rgba(50, 70, 160, 0.21);
+            }
+            .cta-button:hover {
+                background: rgba(60, 68, 100, 0.6);
+                box-shadow: 0 14px 32px rgba(120, 140, 230, 0.22);
+            }
+            .features {
+                background: linear-gradient(
+                    135deg,
+                    rgba(60, 63, 88, 0.78) 60%,
+                    rgba(110, 98, 198, 0.17) 100%
+                );
+                border: 1.5px solid rgba(130, 150, 220, 0.13);
+                box-shadow: 0 2px 36px 0 rgba(50, 40, 110, 0.16) inset,
+                    0 2px 18px 0 rgba(80, 80, 160, 0.13);
+            }
+            .feature-card {
+                background: rgba(40, 38, 60, 0.54);
+                border: 1.5px solid rgba(110, 130, 180, 0.14);
+                box-shadow: 0 6px 28px rgba(60, 80, 130, 0.16),
+                    0 1px 6px rgba(60, 60, 80, 0.16) inset;
+            }
+            .feature-card h2 {
+                color: #e9ebfb;
+            }
+            .feature-card p {
+                color: #bac2d6;
+                text-shadow: 0 1px 8px rgba(60, 80, 130, 0.11);
+            }
+            footer {
+                background: rgba(24, 26, 38, 0.4);
+                color: #e0e6fa;
+                border-top: 1px solid rgba(110, 130, 180, 0.12);
+                box-shadow: 0 1px 14px 1px rgba(30, 38, 60, 0.13) inset;
+            }
+            footer a {
+                color: #6ab7f9;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-sections">
+        <header class="consoles">
+            <div class="consoles-content">
+                <h1>Consoles</h1>
+                <img
+                    src="Images/ConsolesIcon.svg"
+                    alt="Consoles Icon"
+                    class="consoles-icon-image"
+                    loading="lazy"
+                />
+                <a
+                    href="https://apps.apple.com/us/app/consoles/id6738750683"
+                    class="cta-button"
+                    >Get Consoles App</a
+                >
+            </div>
+        </header>
+        <section class="features">
+            <div class="feature-card">
+                <h2>Nostalgic Gaming Hub</h2>
+                <p>
+                    Turn your Apple device into the ultimate classic gaming hub
+                    with support for several video game consoles.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h2>Seamless Experience</h2>
+                <p>
+                    Move effortlessly between your iPhone, iPad, Mac, Apple TV and
+                    Apple Vision Pro, picking up right where you left off.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h2>Consoles 2.0 Coming Soon</h2>
+                <p>
+                    Experience the next generation—more consoles, enhanced
+                    performance, and exciting new features. Stay tuned!
+                </p>
+            </div>
+            <div class="feature-card">
+                <h2>Early Adopter Special</h2>
+                <p>
+                    Purchase now for 65% off and unlock everything forever—no
+                    subscriptions, no ads, no in-app purchases.
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>
+            Consoles by JuiceCo. &copy; 2025. All rights reserved. JuiceCo does
+            not collect user information. Privacy is a fundamental human right.
+        </p>
+        <p>
+            <strong>Note:</strong> This app does not include game content. You
+            must provide your own legally obtained files. We do not support or
+            encourage piracy.
+        </p>
+    </footer>
+</body>
 </html>
