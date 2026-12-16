@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://juiceco.dev/sitemap.xml

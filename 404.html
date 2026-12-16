@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found · Consoles</title>
+<meta name="robots" content="noindex">
+<!-- A host may return this document at any depth. Keep the home link and assets
+     anchored at the site root, including when JavaScript is disabled online. -->
+<base href="/">
+<script>
+  if (location.protocol === "file:") {
+    document.querySelector("base").href = new URL("./", location.href).href;
+  }
+</script>
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<style>
+  /* The error page stays usable even if the host cannot serve shared assets. */
+  :root { color-scheme: light dark; --bg: Canvas; --ink: CanvasText; --accent: #6240cd; --accent-ink: #fff; }
+  body { margin: 0; color: CanvasText; background: Canvas; font: 1rem system-ui, sans-serif; }
+  main.cartridge { min-height: 100vh; min-height: 100svh; display: grid; place-content: center;
+    justify-items: center; text-align: center; padding: 2rem 1rem; box-sizing: border-box; }
+  .cartridge .wordmark { font-weight: 900; font-size: clamp(5rem, 17vw, 10rem); line-height: 1; margin: .2em 0; }
+  .cartridge .pitch { margin: .65rem 0; font-size: clamp(1.4rem, 4vw, 2.2rem); line-height: 1.15; text-wrap: balance; }
+  .cartridge #hint { margin: 0; max-width: 42ch; font-size: 1.1rem; text-wrap: balance; }
+  .cartridge .ctas { margin: 1.7rem 0; }
+  .cartridge select { min-height: 44px; max-width: 100%; padding: .5em; border-radius: .75rem;
+    font: inherit; background: var(--bg, Canvas); color: var(--ink, CanvasText); border: 1px solid currentColor; }
+</style>
+<link rel="stylesheet" href="styles.css?v=ab803906b9">
+<script src="palettes.js?v=6a5cf4c48e"></script>
+<script src="theme.js?v=6c9d9dc4e7"></script>
+</head>
+<body>
+<main class="band tone-base hero cartridge">
+  <img class="app-icon big" src="assets/brand/app-icon.png" alt="" width="80" height="80" onerror="this.hidden=true">
+  <p class="wordmark">404</p>
+  <h1 class="pitch" id="heading">This cartridge didn’t load.</h1>
+  <p id="hint">Blow on it and try the home page.</p>
+  <p class="ctas"><a class="pill pill-solid big" id="home" href="index.html">Back to Consoles</a></p>
+  <select id="region" aria-label="Language and region" hidden>
+    <option lang="en-US" value="en-US">English (US)</option>
+    <option lang="en-GB" value="en-GB">English (UK)</option>
+    <option lang="en-AU" value="en-AU">English (Australia)</option>
+    <option lang="de-DE" value="de-DE">Deutsch</option>
+    <option lang="es-ES" value="es-ES">Español (España)</option>
+    <option lang="es-MX" value="es-MX">Español (México)</option>
+    <option lang="fr-FR" value="fr-FR">Français (France)</option>
+    <option lang="fr-CA" value="fr-CA">Français (Canada)</option>
+    <option lang="it-IT" value="it-IT">Italiano</option>
+    <option lang="pt-BR" value="pt-BR">Português (Brasil)</option>
+    <option lang="pt-PT" value="pt-PT">Português (Portugal)</option>
+    <option lang="ja-JP" value="ja-JP">日本語</option>
+    <option lang="ko-KR" value="ko-KR">한국어</option>
+  </select>
+</main>
+<script>
+(() => {
+  const copy = {
+    en: ["Page not found", "This cartridge didn’t load.", "Blow on it and try the home page.", "Back to Consoles", "Language and region"],
+    de: ["Seite nicht gefunden", "Dieses Modul lässt sich nicht laden.", "Puste mal rein und versuch’s auf der Startseite.", "Zurück zu Consoles", "Sprache und Region"],
+    es: ["Página no encontrada", "No se ha cargado el cartucho.", "Sopla un poco y prueba en la página de inicio.", "Volver a Consoles", "Idioma y región"],
+    "es-MX": ["Página no encontrada", "No se pudo cargar el cartucho.", "Sóplale e intenta desde la página de inicio.", "Volver a Consoles", "Idioma y región"],
+    fr: ["Page introuvable", "Impossible de lire la cartouche.", "Soufflez dessus et réessayez depuis la page d’accueil.", "Retour à Consoles", "Langue et région"],
+    "fr-CA": ["Page introuvable", "Impossible de lire la cartouche.", "Soufflez dessus et réessayez à partir de la page d’accueil.", "Retour à Consoles", "Langue et région"],
+    it: ["Pagina non trovata", "La cartuccia non si è caricata.", "Soffiaci sopra e riprova dalla pagina iniziale.", "Torna a Consoles", "Lingua e area geografica"],
+    pt: ["Página não encontrada", "Não foi possível carregar o cartucho.", "Sopre no cartucho e volte a tentar na página inicial.", "Voltar ao Consoles", "Idioma e região"],
+    "pt-BR": ["Página não encontrada", "O cartucho não carregou.", "Dê uma soprada e tente de novo na página inicial.", "Voltar ao Consoles", "Idioma e região"],
+    ja: ["ページが見つかりません", "カセットを読み込めませんでした。", "ふっと息を吹きかけて、ホームからもう一度お試しください。", "Consolesに戻る", "言語と地域"],
+    ko: ["페이지를 찾을 수 없습니다", "카트리지를 읽지 못했어요.", "후 하고 불어 본 다음 홈에서 다시 시도해 보세요.", "Consoles로 돌아가기", "언어 및 지역"]
+  };
+  const menu = document.getElementById("region");
+  const codes = Array.from(menu.options, option => option.value);
+  const aliases = { "es-419": "es-MX", pt: "pt-PT" };
+  function match(tag) {
+    const normalized = (tag || "").replaceAll("_", "-").toLowerCase();
+    const base = normalized.split("-")[0];
+    return codes.find(code => code.toLowerCase() === normalized) ||
+      (Object.hasOwn(aliases, normalized) && aliases[normalized]) ||
+      codes.find(code => code.startsWith(base + "-"));
+  }
+  function show(code) {
+    const [title, heading, hint, back, label] = copy[code] || copy[code.slice(0, 2)];
+    document.documentElement.lang = code;
+    document.title = title + " · Consoles";
+    document.getElementById("heading").textContent = heading;
+    document.getElementById("hint").textContent = hint;
+    const home = document.getElementById("home");
+    home.textContent = back;
+    home.href = code === "en-US" ? "index.html" : "index." + code + ".html";
+    menu.value = code;
+    menu.setAttribute("aria-label", label);
+    menu.hidden = false;
+  }
+  const url = new URL(location.href);
+  const pathLanguage = url.pathname.match(/(?:^|[/.])([a-z]{2}[-_](?:[a-z]{2}|419))(?=[/.]|$)/i)?.[1];
+  const requested = [url.searchParams.get("lang"), url.searchParams.get("locale"), pathLanguage,
+    ...(navigator.languages || []), navigator.language];
+  show(requested.map(match).find(Boolean) || "en-US");
+  menu.addEventListener("change", () => {
+    show(menu.value);
+    if (location.protocol !== "file:") {
+      url.searchParams.set("lang", menu.value);
+      history.replaceState(null, "", url);
+    }
+  });
+})();
+</script>
+</body>
+</html>

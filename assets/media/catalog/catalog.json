@@ -1,0 +1,1068 @@
+{
+  "2600" : [
+    {
+      "image" : "2600/bridge-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Bridge",
+      "video" : "2600/bridge-usa/replay.mp4"
+    },
+    {
+      "image" : "2600/haunted-house-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Haunted House",
+      "video" : "2600/haunted-house-usa/replay.mp4"
+    },
+    {
+      "image" : "2600/jr-pac-man-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Jr. Pac-Man",
+      "video" : "2600/jr-pac-man-usa/replay.mp4"
+    },
+    {
+      "image" : "2600/jungle-hunt-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Jungle Hunt",
+      "video" : "2600/jungle-hunt-usa/replay.mp4"
+    },
+    {
+      "image" : "2600/lost-luggage-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Lost Luggage",
+      "video" : "2600/lost-luggage-usa/replay.mp4"
+    },
+    {
+      "image" : "2600/phoenix-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Phoenix",
+      "video" : "2600/phoenix-usa/replay.mp4"
+    },
+    {
+      "image" : "2600/space-invaders-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Space Invaders",
+      "video" : "2600/space-invaders-usa/replay.mp4"
+    },
+    {
+      "image" : "2600/space-shuttle-a-journey-into-space-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Space Shuttle - A Journey into Space",
+      "video" : "2600/space-shuttle-a-journey-into-space-usa/replay.mp4"
+    }
+  ],
+  "32x" : [
+    {
+      "image" : "32x/knuckles-chaotix-japan-usa-en/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Knuckles' Chaotix",
+      "video" : "32x/knuckles-chaotix-japan-usa-en/replay.mp4"
+    },
+    {
+      "image" : "32x/space-harrier-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Space Harrier",
+      "video" : "32x/space-harrier-europe/replay.mp4"
+    },
+    {
+      "image" : "32x/stellar-assault-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Stellar Assault",
+      "video" : "32x/stellar-assault-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "32x/virtua-fighter-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Virtua Fighter",
+      "video" : "32x/virtua-fighter-europe/replay.mp4"
+    },
+    {
+      "image" : "32x/wwf-raw-world/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "WWF Raw",
+      "video" : "32x/wwf-raw-world/replay.mp4"
+    }
+  ],
+  "3do" : [
+    {
+      "image" : "3do/zhadnost-the-people-s-party-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Zhadnost - The People's Party",
+      "video" : "3do/zhadnost-the-people-s-party-usa-europe/replay.mp4"
+    }
+  ],
+  "3ds" : [
+    {
+      "image" : "3ds/mario-kart-7-europe-en-fr-de-es-it-nl-pt-ru-rev-1/screenshot.webp",
+      "label" : "Game menus",
+      "title" : "Mario Kart 7",
+      "video" : "3ds/mario-kart-7-europe-en-fr-de-es-it-nl-pt-ru-rev-1/replay.mp4"
+    },
+    {
+      "image" : "3ds/new-super-mario-bros-2-europe-en-fr-de-es-it-nl-pt-ru/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "New Super Mario Bros. 2",
+      "video" : "3ds/new-super-mario-bros-2-europe-en-fr-de-es-it-nl-pt-ru/replay.mp4"
+    },
+    {
+      "image" : "3ds/pokemon-mystery-dungeon-gates-to-infinity-usa/screenshot.webp",
+      "label" : "Game intro",
+      "title" : "Pokemon Mystery Dungeon - Gates to Infinity",
+      "video" : "3ds/pokemon-mystery-dungeon-gates-to-infinity-usa/replay.mp4"
+    },
+    {
+      "image" : "3ds/super-mario-3d-land-europe-en-fr-de-es-it-nl-pt-ru-rev-2/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario 3D Land (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 2)",
+      "video" : "3ds/super-mario-3d-land-europe-en-fr-de-es-it-nl-pt-ru-rev-2/replay.mp4"
+    },
+    {
+      "image" : "3ds/super-mario-3d-land-usa-en-fr-es-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario 3D Land (USA) (En,Fr,Es) (Rev 1)",
+      "video" : "3ds/super-mario-3d-land-usa-en-fr-es-rev-1/replay.mp4"
+    }
+  ],
+  "5200" : [
+    {
+      "image" : "5200/david-crane-s-pitfall-ii-lost-caverns-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "David Crane's Pitfall II - Lost Caverns",
+      "video" : "5200/david-crane-s-pitfall-ii-lost-caverns-usa/replay.mp4"
+    },
+    {
+      "image" : "5200/defender-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Defender",
+      "video" : "5200/defender-usa/replay.mp4"
+    },
+    {
+      "image" : "5200/last-starfighter-the-usa-proto-1984-05-21/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Last Starfighter, The",
+      "video" : "5200/last-starfighter-the-usa-proto-1984-05-21/replay.mp4"
+    },
+    {
+      "image" : "5200/miner-2049er-starring-bounty-bob-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Miner 2049er Starring Bounty Bob",
+      "video" : "5200/miner-2049er-starring-bounty-bob-usa/replay.mp4"
+    },
+    {
+      "image" : "5200/moon-patrol-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Moon Patrol",
+      "video" : "5200/moon-patrol-usa/replay.mp4"
+    },
+    {
+      "image" : "5200/ms-pac-man-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Ms. Pac-Man",
+      "video" : "5200/ms-pac-man-usa/replay.mp4"
+    },
+    {
+      "image" : "5200/realsports-basketball-usa-proto-1983-12-16/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "RealSports Basketball",
+      "video" : "5200/realsports-basketball-usa-proto-1983-12-16/replay.mp4"
+    },
+    {
+      "image" : "5200/star-wars-the-arcade-game-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Star Wars - The Arcade Game",
+      "video" : "5200/star-wars-the-arcade-game-usa/replay.mp4"
+    },
+    {
+      "image" : "5200/zaxxon-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Zaxxon",
+      "video" : "5200/zaxxon-usa/replay.mp4"
+    }
+  ],
+  "7800" : [
+    {
+      "image" : "7800/basketbrawl-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Basketbrawl",
+      "video" : "7800/basketbrawl-usa/replay.mp4"
+    },
+    {
+      "image" : "7800/dark-chambers-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Dark Chambers",
+      "video" : "7800/dark-chambers-usa/replay.mp4"
+    },
+    {
+      "image" : "7800/one-on-one-basketball-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "One-on-One Basketball",
+      "video" : "7800/one-on-one-basketball-usa/replay.mp4"
+    }
+  ],
+  "cv" : [
+    {
+      "image" : "cv/pitfall-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Pitfall!",
+      "video" : "cv/pitfall-usa/replay.mp4"
+    }
+  ],
+  "dreamcast" : [
+    {
+      "image" : "dreamcast/soulcalibur-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Soulcalibur",
+      "video" : "dreamcast/soulcalibur-usa/replay.mp4"
+    }
+  ],
+  "ds" : [
+    {
+      "image" : "ds/elite-beat-agents-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Elite Beat Agents",
+      "video" : "ds/elite-beat-agents-usa/replay.mp4"
+    },
+    {
+      "image" : "ds/metroid-prime-hunters-first-hunt-usa-australia-demo-not-for-resale/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Metroid Prime - Hunters - First Hunt",
+      "video" : "ds/metroid-prime-hunters-first-hunt-usa-australia-demo-not-for-resale/replay.mp4"
+    }
+  ],
+  "fds" : [
+    {
+      "image" : "fds/burgertime-japan-disk-writer/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "BurgerTime",
+      "video" : "fds/burgertime-japan-disk-writer/replay.mp4"
+    },
+    {
+      "image" : "fds/super-mario-bros-2-japan-en/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario Bros. 2",
+      "video" : "fds/super-mario-bros-2-japan-en/replay.mp4"
+    }
+  ],
+  "gb" : [
+    {
+      "image" : "gb/battle-arena-toshinden-usa-sgb-enhanced/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Battle Arena Toshinden",
+      "video" : "gb/battle-arena-toshinden-usa-sgb-enhanced/replay.mp4"
+    },
+    {
+      "image" : "gb/double-dragon-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Double Dragon",
+      "video" : "gb/double-dragon-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "gb/nemesis-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Nemesis",
+      "video" : "gb/nemesis-usa/replay.mp4"
+    },
+    {
+      "image" : "gb/teenage-mutant-hero-turtles-fall-of-the-foot-clan-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Teenage Mutant Hero Turtles - Fall of the Foot Clan",
+      "video" : "gb/teenage-mutant-hero-turtles-fall-of-the-foot-clan-europe/replay.mp4"
+    },
+    {
+      "image" : "gb/tetris-world-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Tetris",
+      "video" : "gb/tetris-world-rev-1/replay.mp4"
+    },
+    {
+      "image" : "gb/xenon-2-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Xenon 2",
+      "video" : "gb/xenon-2-usa-europe/replay.mp4"
+    }
+  ],
+  "gba" : [
+    {
+      "image" : "gba/advance-wars-usa-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Advance Wars",
+      "video" : "gba/advance-wars-usa-rev-1/replay.mp4"
+    },
+    {
+      "image" : "gba/donkey-kong-country-3-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Donkey Kong Country 3",
+      "video" : "gba/donkey-kong-country-3-usa/replay.mp4"
+    },
+    {
+      "image" : "gba/dragon-ball-advanced-adventure-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Dragon Ball - Advanced Adventure",
+      "video" : "gba/dragon-ball-advanced-adventure-usa/replay.mp4"
+    },
+    {
+      "image" : "gba/ed-edd-n-eddy-jawbreakers-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Ed, Edd n Eddy - Jawbreakers!",
+      "video" : "gba/ed-edd-n-eddy-jawbreakers-usa/replay.mp4"
+    },
+    {
+      "image" : "gba/kirby-the-amazing-mirror-europe-en-fr-de-es-it/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Kirby & The Amazing Mirror",
+      "video" : "gba/kirby-the-amazing-mirror-europe-en-fr-de-es-it/replay.mp4"
+    },
+    {
+      "image" : "gba/legend-of-zelda-the-the-minish-cap-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Legend of Zelda, The - The Minish Cap",
+      "video" : "gba/legend-of-zelda-the-the-minish-cap-usa/replay.mp4"
+    },
+    {
+      "image" : "gba/metal-slug-advance-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Metal Slug Advance",
+      "video" : "gba/metal-slug-advance-usa/replay.mp4"
+    },
+    {
+      "image" : "gba/super-mario-advance-2-super-mario-world-usa-australia/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario Advance 2 - Super Mario World",
+      "video" : "gba/super-mario-advance-2-super-mario-world-usa-australia/replay.mp4"
+    },
+    {
+      "image" : "gba/super-mario-advance-4-super-mario-bros-3-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario Advance 4 - Super Mario Bros. 3",
+      "video" : "gba/super-mario-advance-4-super-mario-bros-3-usa/replay.mp4"
+    },
+    {
+      "image" : "gba/tetris-worlds-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Tetris Worlds",
+      "video" : "gba/tetris-worlds-usa/replay.mp4"
+    }
+  ],
+  "gbc" : [
+    {
+      "image" : "gbc/pokemon-edicion-cristal-spain/screenshot.webp",
+      "label" : "Game intro",
+      "title" : "Pokemon - Edicion Cristal",
+      "video" : "gbc/pokemon-edicion-cristal-spain/replay.mp4"
+    }
+  ],
+  "gc" : [
+    {
+      "image" : "gc/f-zero-gx-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "F-Zero GX",
+      "video" : "gc/f-zero-gx-usa/replay.mp4"
+    },
+    {
+      "image" : "gc/harvest-moon-a-wonderful-life-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Harvest Moon - A Wonderful Life",
+      "video" : "gc/harvest-moon-a-wonderful-life-usa/replay.mp4"
+    },
+    {
+      "image" : "gc/legend-of-zelda-the-the-wind-waker-usa-canada/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Legend of Zelda, The - The Wind Waker",
+      "video" : "gc/legend-of-zelda-the-the-wind-waker-usa-canada/replay.mp4"
+    },
+    {
+      "image" : "gc/legend-of-zelda-the-twilight-princess-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Legend of Zelda, The - Twilight Princess",
+      "video" : "gc/legend-of-zelda-the-twilight-princess-usa/replay.mp4"
+    },
+    {
+      "image" : "gc/mario-kart-double-dash-usa/screenshot.webp",
+      "label" : "Game menus",
+      "title" : "Mario Kart - Double Dash!!",
+      "video" : "gc/mario-kart-double-dash-usa/replay.mp4"
+    }
+  ],
+  "gen" : [
+    {
+      "image" : "gen/after-burner-ii-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "After Burner II",
+      "video" : "gen/after-burner-ii-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "gen/altered-beast-usa-europe-rev-2/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Altered Beast",
+      "video" : "gen/altered-beast-usa-europe-rev-2/replay.mp4"
+    },
+    {
+      "image" : "gen/boxing-legends-of-the-ring-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Boxing Legends of the Ring",
+      "video" : "gen/boxing-legends-of-the-ring-usa/replay.mp4"
+    },
+    {
+      "image" : "gen/comix-zone-europe-en-fr-de-es/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Comix Zone",
+      "video" : "gen/comix-zone-europe-en-fr-de-es/replay.mp4"
+    },
+    {
+      "image" : "gen/death-and-return-of-superman-the-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Death and Return of Superman, The",
+      "video" : "gen/death-and-return-of-superman-the-usa/replay.mp4"
+    },
+    {
+      "image" : "gen/death-duel-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Death Duel",
+      "video" : "gen/death-duel-usa/replay.mp4"
+    },
+    {
+      "image" : "gen/demolition-man-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Demolition Man",
+      "video" : "gen/demolition-man-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "gen/desert-strike-return-to-the-gulf-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Desert Strike - Return to the Gulf",
+      "video" : "gen/desert-strike-return-to-the-gulf-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "gen/fantastic-dizzy-usa-europe-en-fr-de-es-it/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Fantastic Dizzy",
+      "video" : "gen/fantastic-dizzy-usa-europe-en-fr-de-es-it/replay.mp4"
+    },
+    {
+      "image" : "gen/formula-one-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Formula One",
+      "video" : "gen/formula-one-usa/replay.mp4"
+    },
+    {
+      "image" : "gen/g-loc-air-battle-world/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "G-LOC - Air Battle",
+      "video" : "gen/g-loc-air-battle-world/replay.mp4"
+    },
+    {
+      "image" : "gen/ghouls-n-ghosts-world-en-ja-rev-a/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Ghouls'n Ghosts",
+      "video" : "gen/ghouls-n-ghosts-world-en-ja-rev-a/replay.mp4"
+    },
+    {
+      "image" : "gen/golden-axe-usa-rev-b-sega-smash-pack/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Golden Axe",
+      "video" : "gen/golden-axe-usa-rev-b-sega-smash-pack/replay.mp4"
+    },
+    {
+      "image" : "gen/haunting-starring-polterguy-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Haunting Starring Polterguy",
+      "video" : "gen/haunting-starring-polterguy-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "gen/sonic-the-hedgehog-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Sonic The Hedgehog",
+      "video" : "gen/sonic-the-hedgehog-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "gen/strider-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Strider",
+      "video" : "gen/strider-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "gen/x-men-2-clone-wars-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "X-Men 2 - Clone Wars",
+      "video" : "gen/x-men-2-clone-wars-usa-europe/replay.mp4"
+    }
+  ],
+  "gg" : [
+    {
+      "image" : "gg/deep-duck-trouble-starring-donald-duck-usa-europe-brazil-en/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Deep Duck Trouble Starring Donald Duck",
+      "video" : "gg/deep-duck-trouble-starring-donald-duck-usa-europe-brazil-en/replay.mp4"
+    },
+    {
+      "image" : "gg/pga-tour-96-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "PGA Tour 96",
+      "video" : "gg/pga-tour-96-usa-europe/replay.mp4"
+    }
+  ],
+  "int" : [
+    {
+      "image" : "int/space-battle-world-v1-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Space Battle",
+      "video" : "int/space-battle-world-v1-1/replay.mp4"
+    }
+  ],
+  "lynx" : [
+    {
+      "image" : "lynx/california-games-world/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "California Games",
+      "video" : "lynx/california-games-world/replay.mp4"
+    },
+    {
+      "image" : "lynx/chip-s-challenge-world/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Chip's Challenge",
+      "video" : "lynx/chip-s-challenge-world/replay.mp4"
+    }
+  ],
+  "n64" : [
+    {
+      "image" : "n64/007-the-world-is-not-enough-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "007 - The World Is Not Enough",
+      "video" : "n64/007-the-world-is-not-enough-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/aerogauge-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "AeroGauge",
+      "video" : "n64/aerogauge-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/all-star-baseball-2001-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "All-Star Baseball 2001",
+      "video" : "n64/all-star-baseball-2001-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/bomberman-64-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Bomberman 64",
+      "video" : "n64/bomberman-64-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/cruis-n-usa-usa-rev-2/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Cruis'n USA",
+      "video" : "n64/cruis-n-usa-usa-rev-2/replay.mp4"
+    },
+    {
+      "image" : "n64/diddy-kong-racing-usa-en-fr-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Diddy Kong Racing",
+      "video" : "n64/diddy-kong-racing-usa-en-fr-rev-1/replay.mp4"
+    },
+    {
+      "image" : "n64/doom-64-usa-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Doom 64",
+      "video" : "n64/doom-64-usa-rev-1/replay.mp4"
+    },
+    {
+      "image" : "n64/duke-nukem-64-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Duke Nukem 64",
+      "video" : "n64/duke-nukem-64-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/fighting-force-64-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Fighting Force 64",
+      "video" : "n64/fighting-force-64-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/goldeneye-007-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "GoldenEye 007",
+      "video" : "n64/goldeneye-007-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/harvest-moon-64-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Harvest Moon 64",
+      "video" : "n64/harvest-moon-64-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/rush-2-extreme-racing-usa-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Rush 2 - Extreme Racing USA",
+      "video" : "n64/rush-2-extreme-racing-usa-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/star-fox-64-usa-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Star Fox 64",
+      "video" : "n64/star-fox-64-usa-rev-1/replay.mp4"
+    },
+    {
+      "image" : "n64/star-wars-episode-i-racer-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Star Wars Episode I - Racer",
+      "video" : "n64/star-wars-episode-i-racer-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/super-mario-64-europe-en-fr-de/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario 64",
+      "video" : "n64/super-mario-64-europe-en-fr-de/replay.mp4"
+    },
+    {
+      "image" : "n64/super-smash-bros-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Smash Bros.",
+      "video" : "n64/super-smash-bros-usa/replay.mp4"
+    },
+    {
+      "image" : "n64/tetrisphere-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Tetrisphere",
+      "video" : "n64/tetrisphere-usa/replay.mp4"
+    }
+  ],
+  "nes" : [
+    {
+      "image" : "nes/1942-japan-usa-en/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "1942",
+      "video" : "nes/1942-japan-usa-en/replay.mp4"
+    },
+    {
+      "image" : "nes/64-in-1-asia-en-pirate/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "64-in-1",
+      "video" : "nes/64-in-1-asia-en-pirate/replay.mp4"
+    },
+    {
+      "image" : "nes/addams-family-the-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Addams Family, The",
+      "video" : "nes/addams-family-the-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/adventures-in-the-magic-kingdom-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Adventures in the Magic Kingdom",
+      "video" : "nes/adventures-in-the-magic-kingdom-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/balloon-fight-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Balloon Fight",
+      "video" : "nes/balloon-fight-europe/replay.mp4"
+    },
+    {
+      "image" : "nes/batman-the-video-game-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Batman - The Video Game",
+      "video" : "nes/batman-the-video-game-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/battlecity-world-namcot-collection-namco-museum-archives-vol-2/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "BattleCity",
+      "video" : "nes/battlecity-world-namcot-collection-namco-museum-archives-vol-2/replay.mp4"
+    },
+    {
+      "image" : "nes/bible-adventures-usa-v1-5-unl/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Bible Adventures",
+      "video" : "nes/bible-adventures-usa-v1-5-unl/replay.mp4"
+    },
+    {
+      "image" : "nes/blaster-master-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Blaster Master",
+      "video" : "nes/blaster-master-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/bubble-bobble-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Bubble Bobble",
+      "video" : "nes/bubble-bobble-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/caesars-palace-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Caesars Palace",
+      "video" : "nes/caesars-palace-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/castlevania-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Castlevania",
+      "video" : "nes/castlevania-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/castlevania-iii-dracula-s-curse-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Castlevania III - Dracula's Curse",
+      "video" : "nes/castlevania-iii-dracula-s-curse-europe/replay.mp4"
+    },
+    {
+      "image" : "nes/donkey-kong-world-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Donkey Kong",
+      "video" : "nes/donkey-kong-world-rev-1/replay.mp4"
+    },
+    {
+      "image" : "nes/donkey-kong-classics-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Donkey Kong Classics",
+      "video" : "nes/donkey-kong-classics-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "nes/dr-mario-japan-usa-en-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Dr. Mario",
+      "video" : "nes/dr-mario-japan-usa-en-rev-1/replay.mp4"
+    },
+    {
+      "image" : "nes/little-nemo-the-dream-master-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Little Nemo - The Dream Master",
+      "video" : "nes/little-nemo-the-dream-master-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/mega-man-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Mega Man",
+      "video" : "nes/mega-man-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/mike-tyson-s-punch-out-japan-usa-en-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Mike Tyson's Punch-Out!!",
+      "video" : "nes/mike-tyson-s-punch-out-japan-usa-en-rev-1/replay.mp4"
+    },
+    {
+      "image" : "nes/pac-man-usa-tengen/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Pac-Man",
+      "video" : "nes/pac-man-usa-tengen/replay.mp4"
+    },
+    {
+      "image" : "nes/super-c-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super C",
+      "video" : "nes/super-c-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/super-mario-bros-world/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario Bros.",
+      "video" : "nes/super-mario-bros-world/replay.mp4"
+    },
+    {
+      "image" : "nes/super-mario-bros-2-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario Bros. 2",
+      "video" : "nes/super-mario-bros-2-europe/replay.mp4"
+    },
+    {
+      "image" : "nes/super-mario-bros-3-usa-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario Bros. 3",
+      "video" : "nes/super-mario-bros-3-usa-rev-1/replay.mp4"
+    },
+    {
+      "image" : "nes/tetris-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Tetris",
+      "video" : "nes/tetris-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/wheel-of-fortune-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Wheel of Fortune",
+      "video" : "nes/wheel-of-fortune-usa/replay.mp4"
+    },
+    {
+      "image" : "nes/whomp-em-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Whomp 'Em",
+      "video" : "nes/whomp-em-usa/replay.mp4"
+    }
+  ],
+  "ngp" : [
+    {
+      "image" : "ngp/samurai-shodown-pocket-fighting-series-japan-europe-en-ja/screenshot.webp",
+      "label" : "Scripted gameplay",
+      "title" : "Samurai Shodown! - Pocket Fighting Series",
+      "video" : "ngp/samurai-shodown-pocket-fighting-series-japan-europe-en-ja/replay.mp4"
+    }
+  ],
+  "ngpc" : [
+    {
+      "image" : "ngpc/pac-man-world-en-ja/screenshot.webp",
+      "label" : "Attract mode",
+      "title" : "Pac-Man",
+      "video" : "ngpc/pac-man-world-en-ja/replay.mp4"
+    }
+  ],
+  "o2" : [
+    {
+      "image" : "o2/alien-invaders-plus-usa-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Alien Invaders - Plus",
+      "video" : "o2/alien-invaders-plus-usa-europe/replay.mp4"
+    },
+    {
+      "image" : "o2/attack-of-the-timelord-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Attack of the Timelord",
+      "video" : "o2/attack-of-the-timelord-usa/replay.mp4"
+    }
+  ],
+  "pce" : [
+    {
+      "image" : "pce/bonk-s-revenge-usa-alt-2/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Bonk's Revenge",
+      "video" : "pce/bonk-s-revenge-usa-alt-2/replay.mp4"
+    }
+  ],
+  "pcecd" : [
+    {
+      "image" : "pcecd/tengai-makyou-deden-no-den-japan/screenshot.webp",
+      "label" : "Scripted gameplay",
+      "title" : "Tengai Makyou - Deden no Den",
+      "video" : "pcecd/tengai-makyou-deden-no-den-japan/replay.mp4"
+    }
+  ],
+  "pcfx" : [
+    {
+      "image" : "pcfx/choujin-heiki-zeroigar-japan/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Choujin Heiki Zeroigar",
+      "video" : "pcfx/choujin-heiki-zeroigar-japan/replay.mp4"
+    }
+  ],
+  "pm" : [
+    {
+      "image" : "pm/pokemon-tetris-europe-en-fr-de/screenshot.webp",
+      "label" : "Scripted gameplay",
+      "title" : "Pokémon Tetris",
+      "video" : "pm/pokemon-tetris-europe-en-fr-de/replay.mp4"
+    }
+  ],
+  "ps1" : [
+    {
+      "image" : "ps1/pitfall-3d-beyond-the-jungle-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Pitfall 3D - Beyond the Jungle",
+      "video" : "ps1/pitfall-3d-beyond-the-jungle-usa/replay.mp4"
+    },
+    {
+      "image" : "ps1/resident-evil-survivor-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Resident Evil - Survivor",
+      "video" : "ps1/resident-evil-survivor-usa/replay.mp4"
+    }
+  ],
+  "ps2" : [
+    {
+      "image" : "ps2/tekken-tag-tournament-usa-v2-00/screenshot.webp",
+      "label" : "Scripted gameplay",
+      "title" : "Tekken Tag Tournament",
+      "video" : "ps2/tekken-tag-tournament-usa-v2-00/replay.mp4"
+    }
+  ],
+  "psp" : [
+    {
+      "image" : "psp/gran-turismo-usa-en-fr-es-v2-00/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Gran Turismo",
+      "video" : "psp/gran-turismo-usa-en-fr-es-v2-00/replay.mp4"
+    },
+    {
+      "image" : "psp/patapon-usa/screenshot.webp",
+      "label" : "Game intro",
+      "title" : "Patapon",
+      "video" : "psp/patapon-usa/replay.mp4"
+    }
+  ],
+  "sat" : [
+    {
+      "image" : "sat/sega-rally-championship-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Sega Rally Championship",
+      "video" : "sat/sega-rally-championship-usa/replay.mp4"
+    }
+  ],
+  "scd" : [
+    {
+      "image" : "scd/sonic-cd-usa-re125-alt-2/screenshot.webp",
+      "label" : "Game demonstration",
+      "title" : "Sonic CD",
+      "video" : "scd/sonic-cd-usa-re125-alt-2/replay.mp4"
+    }
+  ],
+  "sg1k" : [
+    {
+      "image" : "sg1k/congo-bongo-japan-europe-australia-new-zealand-en-rev-1/screenshot.webp",
+      "label" : "Scripted gameplay",
+      "title" : "Congo Bongo",
+      "video" : "sg1k/congo-bongo-japan-europe-australia-new-zealand-en-rev-1/replay.mp4"
+    }
+  ],
+  "sms" : [
+    {
+      "image" : "sms/ghost-house-usa-europe-brazil-en/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Ghost House",
+      "video" : "sms/ghost-house-usa-europe-brazil-en/replay.mp4"
+    }
+  ],
+  "snes" : [
+    {
+      "image" : "snes/a-s-p-air-strike-patrol-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "A.S.P. - Air Strike Patrol",
+      "video" : "snes/a-s-p-air-strike-patrol-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/aladdin-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Aladdin",
+      "video" : "snes/aladdin-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/b-o-b-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "B.O.B.",
+      "video" : "snes/b-o-b-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/batman-returns-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Batman Returns",
+      "video" : "snes/batman-returns-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/demon-s-crest-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Demon's Crest",
+      "video" : "snes/demon-s-crest-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/donkey-kong-country-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Donkey Kong Country",
+      "video" : "snes/donkey-kong-country-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/earthworm-jim-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Earthworm Jim",
+      "video" : "snes/earthworm-jim-europe/replay.mp4"
+    },
+    {
+      "image" : "snes/kirby-s-dream-course-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Kirby's Dream Course",
+      "video" : "snes/kirby-s-dream-course-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/micro-machines-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Micro Machines",
+      "video" : "snes/micro-machines-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/nba-jam-usa-rev-1/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "NBA Jam",
+      "video" : "snes/nba-jam-usa-rev-1/replay.mp4"
+    },
+    {
+      "image" : "snes/rock-n-roll-racing-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Rock N' Roll Racing",
+      "video" : "snes/rock-n-roll-racing-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/street-fighter-ii-turbo-europe/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Street Fighter II Turbo",
+      "video" : "snes/street-fighter-ii-turbo-europe/replay.mp4"
+    },
+    {
+      "image" : "snes/super-mario-kart-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario Kart",
+      "video" : "snes/super-mario-kart-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/super-mario-world-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Mario World",
+      "video" : "snes/super-mario-world-usa/replay.mp4"
+    },
+    {
+      "image" : "snes/super-metroid-japan-usa-en-ja/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Super Metroid",
+      "video" : "snes/super-metroid-japan-usa-en-ja/replay.mp4"
+    },
+    {
+      "image" : "snes/top-gear-usa/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Top Gear",
+      "video" : "snes/top-gear-usa/replay.mp4"
+    }
+  ],
+  "sv" : [
+    {
+      "image" : "sv/crystball/screenshot.webp",
+      "label" : "Attract mode",
+      "title" : "Crystball",
+      "video" : "sv/crystball/replay.mp4"
+    }
+  ],
+  "vb" : [
+    {
+      "image" : "vb/mario-s-tennis-japan-usa-en/screenshot.webp",
+      "label" : "Scripted gameplay",
+      "title" : "Mario's Tennis",
+      "video" : "vb/mario-s-tennis-japan-usa-en/replay.mp4"
+    }
+  ],
+  "vec" : [
+    {
+      "image" : "vec/bedlam-world/screenshot.webp",
+      "label" : "Game demonstration",
+      "title" : "Bedlam",
+      "video" : "vec/bedlam-world/replay.mp4"
+    }
+  ],
+  "wii" : [
+    {
+      "image" : "wii/mario-kart-wii-europe-australia-en-fr-de-es-it/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Mario Kart Wii",
+      "video" : "wii/mario-kart-wii-europe-australia-en-fr-de-es-it/replay.mp4"
+    }
+  ],
+  "ws" : [
+    {
+      "image" : "ws/gunpey-japan/screenshot.webp",
+      "label" : "Scripted gameplay",
+      "title" : "GunPey",
+      "video" : "ws/gunpey-japan/replay.mp4"
+    }
+  ],
+  "wsc" : [
+    {
+      "image" : "wsc/rockman-exe-ws-japan/screenshot.webp",
+      "label" : "Gameplay",
+      "title" : "Rockman EXE WS",
+      "video" : "wsc/rockman-exe-ws-japan/replay.mp4"
+    }
+  ]
+}
