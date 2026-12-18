@@ -31,7 +31,7 @@
 <meta name="theme-color" content="#6028ed">
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
-<link rel="stylesheet" href="home.css?v=9674d669a8">
+<link rel="stylesheet" href="home.css?v=599516db01">
 <link rel="canonical" href="https://juiceco.dev/index.ko-KR.html">
 <meta property="og:url" content="https://juiceco.dev/index.ko-KR.html">
 </head>
@@ -180,7 +180,7 @@
       <button id="following" data-label="next" aria-label="Next flavor"><svg><use href="#back"/></svg></button>
       <button class="shuffle" data-label="shuffle" aria-label="Surprise me" title="Surprise me"><svg><use href="#shuffle"/></svg></button>
     </div>
-    <nav><a href="#library" data-copy="gallery">갤러리</a><a href="media-library.ko-KR.html" data-media data-site="mediaNav">미디어</a><a href="#price" data-site="pricing">가격</a><a class="mini-cta" href="#beta"><span data-copy="shortBeta">베타 참여</span> <svg><use href="#go"/></svg></a>
+    <nav><a href="#library" data-copy="gallery">갤러리</a><a href="media-library.ko-KR.html" data-media data-site="mediaNav">미디어</a><a href="#price" data-site="pricing">가격</a><a class="mini-cta" data-store href="https://apps.apple.com/kr/app/consoles/id6738750683"><span data-site="downloadShort">다운로드</span> <svg><use href="#go"/></svg></a>
       <label class="language">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
         <span id="language-tag" aria-hidden="true">EN-US</span><svg aria-hidden="true"><use href="#chev"/></svg>
@@ -208,7 +208,7 @@
       <div class="intro">
         <h1 aria-live="polite" aria-atomic="true"><span id="line1">내 게임을</span><span id="line2">한곳에.</span></h1>
         <p id="lead">41개 클래식 시스템의 좋아하는 게임을 모든 Apple 기기에서 즐기세요.</p>
-        <div class="actions"><a class="cta" href="#beta"><span data-copy="beta">베타 참여하기</span> <svg><use href="#go"/></svg></a>
+        <div class="actions"><a class="store-badge" data-store href="https://apps.apple.com/kr/app/consoles/id6738750683"><img src="assets/brand/app-store/ko.svg" alt="App Store에서 Consoles 다운로드" height="48"></a>
           <a class="more" href="#in-play"><svg class="round"><use href="#down"/></svg><span id="action-label">See it in action</span></a>
         </div>
       </div>
@@ -359,13 +359,13 @@
       <details><summary data-copy="existing">이미 Consoles를 구입했다면요?</summary><p data-copy="existingAnswer">Consoles 1을 구입하셨다면 2.0의 모든 시스템이 잠금 해제됩니다. 구입에 사용한 Apple 계정으로 설정에서 구입 항목 복원을 선택하세요.</p></details>
     </div></div>
   </section>
-  <footer id="beta">
+  <footer id="download">
     <div class="wrap center">
       <svg class="footpad"><use href="#pad"/></svg>
       <h2 data-copy="ready">한판 할까요?</h2>
-      <p data-copy="betaIntro">TestFlight에서 Consoles 2.0 베타를 만나 보세요.</p>
-      <a class="cta" href="https://testflight.apple.com/join/4QYsYq6u" target="_blank" rel="noopener"><span data-copy="testflight">TestFlight 열기</span> <svg><use href="#go"/></svg></a>
-      <small data-copy="warning">베타는 이 기기의 Consoles 1을 대체하고 보관함을 복사합니다. TestFlight의 구입 항목은 테스트용입니다.</small>
+      <p data-site="downloadIntro">보유한 게임으로 41개 시스템을 모두 체험해 보세요. 총 2시간 동안 무료로 플레이할 수 있습니다.</p>
+      <a class="cta" data-store href="https://apps.apple.com/kr/app/consoles/id6738750683"><span data-site="downloadApp">Consoles 다운로드</span> <svg><use href="#go"/></svg></a>
+      <small data-site="downloadTerms">무료 다운로드 · 앱 내 구입 가능</small>
       <nav class="resources" data-site-label="footer" aria-label="바닥글">
         <a href="#systems" data-site="systems">지원 기종</a>
         <a href="media-library.ko-KR.html" data-media data-site="mediaLabel">미디어 보관함</a>
@@ -376,7 +376,7 @@
         <a href="https://discord.gg/K4x6uHDyxa">Discord</a><a href="https://www.youtube.com/@ConsolesDevelopers">YouTube</a>
       </nav>
       <small class="rights" data-site="rights">게임과 기종 이름은 호환성 및 영상 내용을 설명하기 위해 사용합니다. 모든 권리는 각 소유자에게 있습니다.</small>
-      <div class="closing"><a href="https://apps.apple.com/kr/app/consoles/id6738750683" data-copy="store">App Store에서 Consoles 1 보기 ↗</a><a href="#top" data-copy="top">맨 위로 ↑</a></div>
+      <div class="closing"><a data-store href="https://apps.apple.com/kr/app/consoles/id6738750683"><span data-site="store">App Store에서 Consoles 보기</span> ↗</a><a href="#top" data-copy="top">맨 위로 ↑</a></div>
     </div>
   </footer>
 </main>
@@ -403,8 +403,8 @@
   </div>
 </dialog>
 <script src="home-data.js?v=826ba71fd9"></script>
-<script src="home-copy.js?v=7aed3d8299"></script>
-<script src="home-sections.js?v=c52c9a72ea"></script>
-<script src="site.js?v=8ef120ca84"></script>
+<script src="home-copy.js?v=aabfa17feb"></script>
+<script src="home-sections.js?v=fc27260aa9"></script>
+<script src="site.js?v=eb76c4cad2"></script>
 </body>
 </html>

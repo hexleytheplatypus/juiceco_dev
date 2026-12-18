@@ -7,14 +7,14 @@ const root=document.documentElement, keys=directory.map(item=>item.id);
 const reduce=matchMedia('(prefers-reduced-motion:reduce)');
 // App Store locale codes serve as stable shareable URL values. HTML uses BCP 47.
 const languages={
- 'en-US':['English (United States)','us'],'en-GB':['English (United Kingdom)','gb'],'en-AU':['English (Australia)','au'],
- 'de-DE':['Deutsch (Deutschland)','de'],'es-ES':['Español (España)','es'],'es-MX':['Español (México)','mx'],
- 'fr-FR':['Français (France)','fr'],'fr-CA':['Français (Canada)','ca'],it:['Italiano (Italia)','it'],
- 'pt-BR':['Português (Brasil)','br'],'pt-PT':['Português (Portugal)','pt'],ja:['日本語','jp'],ko:['한국어','kr']
+ 'en-US':'English (United States)','en-GB':'English (United Kingdom)','en-AU':'English (Australia)',
+ 'de-DE':'Deutsch (Deutschland)','es-ES':'Español (España)','es-MX':'Español (México)',
+ 'fr-FR':'Français (France)','fr-CA':'Français (Canada)',it:'Italiano (Italia)',
+ 'pt-BR':'Português (Brasil)','pt-PT':'Português (Portugal)',ja:'日本語',ko:'한국어'
 };
 const languageCodes=Object.keys(languages),languageSelect=$('#language');
 for(const code of languageCodes){
- const option=new Option(languages[code][0],code);
+ const option=new Option(languages[code],code);
  option.lang=code;
  languageSelect.add(option);
 }
@@ -79,7 +79,7 @@ function localize(code){
  for(const node of $$('[data-site]'))node.textContent=ConsolesSections[code][node.dataset.site];
  for(const node of $$('[data-site-label]'))node.setAttribute('aria-label',ConsolesSections[code][node.dataset.siteLabel]);
  languageSelect.value=code;
- languageSelect.title=languages[code][0];
+ languageSelect.title=languages[code];
  text('#language-tag',code.toUpperCase());
  for(const el of $$('[data-copy]'))el.textContent=copy[el.dataset.copy];
  for(const el of $$('[data-label]'))el.setAttribute('aria-label',copy[el.dataset.label]);
@@ -89,7 +89,11 @@ function localize(code){
  const privacyPage=route(code,'privacy');
  $('[data-privacy]').href=privacyPage;
  $('[data-support]').href=privacyPage+'#support';
- $('.closing a').href='https://apps.apple.com/'+languages[code][1]+'/app/consoles/id6738750683';
+ const {storeURL,storeBadge,badgeAlt}=ConsolesSections[code];
+ for(const link of $$('[data-store]'))link.href=storeURL;
+ const badge=$('.store-badge img');
+ badge.alt=badgeAlt;
+ if(badge.getAttribute('src')!==storeBadge)badge.src=storeBadge;
  for(const b of $$('.makers button')){
   const maker=b.dataset.maker;
   b.textContent=maker==='All'?copy.every:maker==='Others'?copy.other:maker;
@@ -792,7 +796,7 @@ function pick(k,write,hash,code=locale||preferredLocale()){
  const changed=locale!==code;
  if(k===mode&&!first&&!changed)return;
  // Keep the same part of the page in view when the library or replay changes height.
- const anchor=!first&&scrollY>100&&$$('#devices,#device-tour:not([hidden]),#library h2,#shelf,#in-play:not([hidden]),#sync,#systems,#price,#faq,#beta').reverse()
+ const anchor=!first&&scrollY>100&&$$('#devices,#device-tour:not([hidden]),#library h2,#shelf,#in-play:not([hidden]),#sync,#systems,#price,#faq,#download').reverse()
     .find(el=>el.getBoundingClientRect().top<innerHeight*.5);
  const anchorY=anchor&&anchor.getBoundingClientRect().top;
  if(!first)root.dataset.interactive='';

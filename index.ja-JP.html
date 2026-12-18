@@ -31,7 +31,7 @@
 <meta name="theme-color" content="#6028ed">
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
-<link rel="stylesheet" href="home.css?v=9674d669a8">
+<link rel="stylesheet" href="home.css?v=599516db01">
 <link rel="canonical" href="https://juiceco.dev/index.ja-JP.html">
 <meta property="og:url" content="https://juiceco.dev/index.ja-JP.html">
 </head>
@@ -180,7 +180,7 @@
       <button id="following" data-label="next" aria-label="Next flavor"><svg><use href="#back"/></svg></button>
       <button class="shuffle" data-label="shuffle" aria-label="Surprise me" title="Surprise me"><svg><use href="#shuffle"/></svg></button>
     </div>
-    <nav><a href="#library" data-copy="gallery">ギャラリー</a><a href="media-library.ja-JP.html" data-media data-site="mediaNav">メディア</a><a href="#price" data-site="pricing">料金</a><a class="mini-cta" href="#beta"><span data-copy="shortBeta">ベータ版を試す</span> <svg><use href="#go"/></svg></a>
+    <nav><a href="#library" data-copy="gallery">ギャラリー</a><a href="media-library.ja-JP.html" data-media data-site="mediaNav">メディア</a><a href="#price" data-site="pricing">料金</a><a class="mini-cta" data-store href="https://apps.apple.com/jp/app/consoles/id6738750683"><span data-site="downloadShort">ダウンロード</span> <svg><use href="#go"/></svg></a>
       <label class="language">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
         <span id="language-tag" aria-hidden="true">EN-US</span><svg aria-hidden="true"><use href="#chev"/></svg>
@@ -208,7 +208,7 @@
       <div class="intro">
         <h1 aria-live="polite" aria-atomic="true"><span id="line1">好きなゲームを、</span><span id="line2">ひとつの場所に。</span></h1>
         <p id="lead">41の懐かしいシステムのゲームを、いつものAppleデバイスで楽しもう。</p>
-        <div class="actions"><a class="cta" href="#beta"><span data-copy="beta">ベータ版を試す</span> <svg><use href="#go"/></svg></a>
+        <div class="actions"><a class="store-badge" data-store href="https://apps.apple.com/jp/app/consoles/id6738750683"><img src="assets/brand/app-store/ja.svg" alt="App StoreでConsolesをダウンロード" height="48"></a>
           <a class="more" href="#in-play"><svg class="round"><use href="#down"/></svg><span id="action-label">See it in action</span></a>
         </div>
       </div>
@@ -359,13 +359,13 @@
       <details><summary data-copy="existing">すでにConsolesを購入している場合は？</summary><p data-copy="existingAnswer">Consoles 1を購入済みなら、2.0のすべてのシステムが使えます。購入時のApple Accountで「設定」から「購入を復元」を選択してください。</p></details>
     </div></div>
   </section>
-  <footer id="beta">
+  <footer id="download">
     <div class="wrap center">
       <svg class="footpad"><use href="#pad"/></svg>
       <h2 data-copy="ready">遊ぶ準備はできた？</h2>
-      <p data-copy="betaIntro">TestFlightでConsoles 2.0のベータ版をお試しください。</p>
-      <a class="cta" href="https://testflight.apple.com/join/4QYsYq6u" target="_blank" rel="noopener"><span data-copy="testflight">TestFlightを開く</span> <svg><use href="#go"/></svg></a>
-      <small data-copy="warning">ベータ版はこのデバイスのConsoles 1を置き換え、ライブラリをコピーします。TestFlightでの購入はテスト用です。</small>
+      <p data-site="downloadIntro">お持ちのゲームで、全41機種を合計2時間無料でお試しいただけます。</p>
+      <a class="cta" data-store href="https://apps.apple.com/jp/app/consoles/id6738750683"><span data-site="downloadApp">Consolesをダウンロード</span> <svg><use href="#go"/></svg></a>
+      <small data-site="downloadTerms">ダウンロードは無料です。アプリ内課金があります。</small>
       <nav class="resources" data-site-label="footer" aria-label="フッター">
         <a href="#systems" data-site="systems">対応機種</a>
         <a href="media-library.ja-JP.html" data-media data-site="mediaLabel">メディアライブラリ</a>
@@ -376,7 +376,7 @@
         <a href="https://discord.gg/K4x6uHDyxa">Discord</a><a href="https://www.youtube.com/@ConsolesDevelopers">YouTube</a>
       </nav>
       <small class="rights" data-site="rights">ゲーム名や機種名は対応状況と映像の内容を示すために使用しています。すべての権利は各権利者に帰属します。</small>
-      <div class="closing"><a href="https://apps.apple.com/jp/app/consoles/id6738750683" data-copy="store">App StoreでConsoles 1を見る ↗</a><a href="#top" data-copy="top">先頭に戻る ↑</a></div>
+      <div class="closing"><a data-store href="https://apps.apple.com/jp/app/consoles/id6738750683"><span data-site="store">App StoreでConsolesを見る</span> ↗</a><a href="#top" data-copy="top">先頭に戻る ↑</a></div>
     </div>
   </footer>
 </main>
@@ -403,8 +403,8 @@
   </div>
 </dialog>
 <script src="home-data.js?v=826ba71fd9"></script>
-<script src="home-copy.js?v=7aed3d8299"></script>
-<script src="home-sections.js?v=c52c9a72ea"></script>
-<script src="site.js?v=8ef120ca84"></script>
+<script src="home-copy.js?v=aabfa17feb"></script>
+<script src="home-sections.js?v=fc27260aa9"></script>
+<script src="site.js?v=eb76c4cad2"></script>
 </body>
 </html>

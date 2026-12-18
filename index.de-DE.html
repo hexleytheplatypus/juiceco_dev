@@ -31,7 +31,7 @@
 <meta name="theme-color" content="#6028ed">
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
-<link rel="stylesheet" href="home.css?v=9674d669a8">
+<link rel="stylesheet" href="home.css?v=599516db01">
 <link rel="canonical" href="https://juiceco.dev/index.de-DE.html">
 <meta property="og:url" content="https://juiceco.dev/index.de-DE.html">
 </head>
@@ -180,7 +180,7 @@
       <button id="following" data-label="next" aria-label="Next flavor"><svg><use href="#back"/></svg></button>
       <button class="shuffle" data-label="shuffle" aria-label="Surprise me" title="Surprise me"><svg><use href="#shuffle"/></svg></button>
     </div>
-    <nav><a href="#library" data-copy="gallery">Galerie</a><a href="media-library.de-DE.html" data-media data-site="mediaNav">Medien</a><a href="#price" data-site="pricing">Preise</a><a class="mini-cta" href="#beta"><span data-copy="shortBeta">Beta testen</span> <svg><use href="#go"/></svg></a>
+    <nav><a href="#library" data-copy="gallery">Galerie</a><a href="media-library.de-DE.html" data-media data-site="mediaNav">Medien</a><a href="#price" data-site="pricing">Preise</a><a class="mini-cta" data-store href="https://apps.apple.com/de/app/consoles/id6738750683"><span data-site="downloadShort">Laden</span> <svg><use href="#go"/></svg></a>
       <label class="language">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
         <span id="language-tag" aria-hidden="true">EN-US</span><svg aria-hidden="true"><use href="#chev"/></svg>
@@ -208,7 +208,7 @@
       <div class="intro">
         <h1 aria-live="polite" aria-atomic="true"><span id="line1">Deine Spiele.</span><span id="line2">Eine Mediathek.</span></h1>
         <p id="lead">Hol dir deine Lieblingsspiele von 41 klassischen Systemen auf alle deine Apple-Geräte.</p>
-        <div class="actions"><a class="cta" href="#beta"><span data-copy="beta">Beta testen</span> <svg><use href="#go"/></svg></a>
+        <div class="actions"><a class="store-badge" data-store href="https://apps.apple.com/de/app/consoles/id6738750683"><img src="assets/brand/app-store/de.svg" alt="Consoles im App Store laden" height="48"></a>
           <a class="more" href="#in-play"><svg class="round"><use href="#down"/></svg><span id="action-label">See it in action</span></a>
         </div>
       </div>
@@ -359,13 +359,13 @@
       <details><summary data-copy="existing">Was ist, wenn ich Consoles schon habe?</summary><p data-copy="existingAnswer">Ein Kauf von Consoles 1 schaltet alle Systeme in Version 2.0 frei. Wähle in den Einstellungen „Käufe wiederherstellen“ mit dem Apple Account, den du beim Kauf verwendet hast.</p></details>
     </div></div>
   </section>
-  <footer id="beta">
+  <footer id="download">
     <div class="wrap center">
       <svg class="footpad"><use href="#pad"/></svg>
       <h2 data-copy="ready">Lust auf ein Spiel?</h2>
-      <p data-copy="betaIntro">Teste die Beta von Consoles 2.0 mit TestFlight.</p>
-      <a class="cta" href="https://testflight.apple.com/join/4QYsYq6u" target="_blank" rel="noopener"><span data-copy="testflight">TestFlight öffnen</span> <svg><use href="#go"/></svg></a>
-      <small data-copy="warning">Die Beta ersetzt Consoles 1 auf diesem Gerät und kopiert die Mediathek. Käufe in TestFlight sind Testkäufe.</small>
+      <p data-site="downloadIntro">Probiere mit deinen eigenen Spielen alle 41 Systeme aus. Die ersten zwei Stunden Spielzeit sind kostenlos.</p>
+      <a class="cta" data-store href="https://apps.apple.com/de/app/consoles/id6738750683"><span data-site="downloadApp">Consoles laden</span> <svg><use href="#go"/></svg></a>
+      <small data-site="downloadTerms">Kostenloser Download. In-App-Käufe möglich.</small>
       <nav class="resources" data-site-label="footer" aria-label="Fußzeile">
         <a href="#systems" data-site="systems">Systeme</a>
         <a href="media-library.de-DE.html" data-media data-site="mediaLabel">Mediathek</a>
@@ -376,7 +376,7 @@
         <a href="https://discord.gg/K4x6uHDyxa">Discord</a><a href="https://www.youtube.com/@ConsolesDevelopers">YouTube</a>
       </nav>
       <small class="rights" data-site="rights">Spiel- und Systemnamen kennzeichnen die Kompatibilität und gezeigten Inhalte. Alle Rechte liegen bei den jeweiligen Inhabern.</small>
-      <div class="closing"><a href="https://apps.apple.com/de/app/consoles/id6738750683" data-copy="store">Consoles 1 im App Store ↗</a><a href="#top" data-copy="top">Nach oben ↑</a></div>
+      <div class="closing"><a data-store href="https://apps.apple.com/de/app/consoles/id6738750683"><span data-site="store">Consoles im App Store</span> ↗</a><a href="#top" data-copy="top">Nach oben ↑</a></div>
     </div>
   </footer>
 </main>
@@ -403,8 +403,8 @@
   </div>
 </dialog>
 <script src="home-data.js?v=826ba71fd9"></script>
-<script src="home-copy.js?v=7aed3d8299"></script>
-<script src="home-sections.js?v=c52c9a72ea"></script>
-<script src="site.js?v=8ef120ca84"></script>
+<script src="home-copy.js?v=aabfa17feb"></script>
+<script src="home-sections.js?v=fc27260aa9"></script>
+<script src="site.js?v=eb76c4cad2"></script>
 </body>
 </html>

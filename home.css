@@ -45,6 +45,9 @@ h1 span+span{color:var(--accent)}
 .intro p,.center>p,.play-text>p{font-size:clamp(19px,1.63vw,25px);line-height:1.36;letter-spacing:-.027em;font-weight:480;text-wrap:pretty}
 .intro p{margin:1.22em 0 1.54em;max-width:21em;width:94%;min-height:2.72em;text-wrap:balance}
 .actions{gap:clamp(19px,2.1vw,36px)}
+/* Keep Apple's artwork at its native proportions with room around the mark. */
+.store-badge{display:inline-block;flex:none;line-height:0;border-radius:11px}
+.store-badge img{display:block;width:auto;height:clamp(44px,3.8vw,54px)}
 .actions a,.cta{white-space:nowrap;letter-spacing:-.025em}
 .cta,.mini-cta{background:var(--accent);color:var(--on-accent);border-radius:90px;gap:.7em;font-size:clamp(17px,1.35vw,21px);padding:1em 1.48em;font-weight:790;transition:background-color .3s,color .3s,transform .22s}
 .cta:hover,.mini-cta:hover{transform:translateY(-3px)}
@@ -598,6 +601,8 @@ html:not([data-flavor=vb],[data-flavor=all]) #device-tour:before{
 .language select{font:inherit;position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
 .language:focus-within{outline:2px solid currentColor;outline-offset:3px;border-radius:10px}
 .actions,.closing{flex-wrap:wrap;row-gap:14px}
+@media(max-width:385px){.store-badge img{height:40px}}
+@media(max-width:335px){.actions{flex-direction:column;gap:16px}}
 .intro,.tour-copy,.play-text,.questions>*{min-width:0}
 h2,.questions summary,.swatch b{overflow-wrap:anywhere;hyphens:auto}
 :lang(ja) h1,:lang(ko) h1,:lang(ja) h2,:lang(ko) h2{line-height:1.16}
